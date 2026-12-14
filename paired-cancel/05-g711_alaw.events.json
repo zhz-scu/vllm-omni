@@ -1,0 +1,181 @@
+[
+ {
+  "at_ms": 29.18,
+  "type": "input_audio_buffer.speech_started",
+  "response_id": null
+ },
+ {
+  "at_ms": 1032.14,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 1956.35,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 2977.72,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 3950.47,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 4954.3,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 7078.79,
+  "type": "response.created",
+  "response_id": "resp-duplex-0466dd9f7c5c4a8994c50a7e9ce6ed1e-0-ea641fb6"
+ },
+ {
+  "at_ms": 7078.95,
+  "type": "conversation.item.added",
+  "response_id": null
+ },
+ {
+  "at_ms": 7078.98,
+  "type": "conversation.item.created",
+  "response_id": null
+ },
+ {
+  "at_ms": 7079.1,
+  "type": "response.output_item.added",
+  "response_id": "resp-duplex-0466dd9f7c5c4a8994c50a7e9ce6ed1e-0-ea641fb6"
+ },
+ {
+  "at_ms": 7079.27,
+  "type": "response.content_part.added",
+  "response_id": "resp-duplex-0466dd9f7c5c4a8994c50a7e9ce6ed1e-0-ea641fb6"
+ },
+ {
+  "at_ms": 7079.86,
+  "type": "response.speak",
+  "response_id": "resp-duplex-0466dd9f7c5c4a8994c50a7e9ce6ed1e-0-ea641fb6"
+ },
+ {
+  "at_ms": 7080.96,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-0466dd9f7c5c4a8994c50a7e9ce6ed1e-0-ea641fb6",
+  "wire_bytes": 1280,
+  "format": "g711_alaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 7081.12,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-0466dd9f7c5c4a8994c50a7e9ce6ed1e-0-ea641fb6",
+  "delta": "先练"
+ },
+ {
+  "at_ms": 7229.98,
+  "type": "playback.acknowledged",
+  "response_id": null
+ },
+ {
+  "at_ms": 7432.34,
+  "type": "response.output_audio.done",
+  "response_id": "resp-duplex-0466dd9f7c5c4a8994c50a7e9ce6ed1e-0-ea641fb6"
+ },
+ {
+  "at_ms": 7432.69,
+  "type": "response.output_audio_transcript.done",
+  "response_id": "resp-duplex-0466dd9f7c5c4a8994c50a7e9ce6ed1e-0-ea641fb6"
+ },
+ {
+  "at_ms": 7432.96,
+  "type": "response.content_part.done",
+  "response_id": "resp-duplex-0466dd9f7c5c4a8994c50a7e9ce6ed1e-0-ea641fb6"
+ },
+ {
+  "at_ms": 7433.54,
+  "type": "response.output_item.done",
+  "response_id": "resp-duplex-0466dd9f7c5c4a8994c50a7e9ce6ed1e-0-ea641fb6"
+ },
+ {
+  "at_ms": 7434.06,
+  "type": "conversation.item.done",
+  "response_id": null
+ },
+ {
+  "at_ms": 7434.67,
+  "type": "response.done",
+  "response_id": "resp-duplex-0466dd9f7c5c4a8994c50a7e9ce6ed1e-0-ea641fb6",
+  "status": "cancelled"
+ },
+ {
+  "at_ms": 7434.79,
+  "type": "rate_limits.updated",
+  "response_id": null
+ },
+ {
+  "at_ms": 8033.67,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 8949.52,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 9956.81,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 12889.87,
+  "type": "response.created",
+  "response_id": "resp-duplex-0466dd9f7c5c4a8994c50a7e9ce6ed1e-1-2da57675"
+ },
+ {
+  "at_ms": 12890.01,
+  "type": "conversation.item.added",
+  "response_id": null
+ },
+ {
+  "at_ms": 12890.09,
+  "type": "conversation.item.created",
+  "response_id": null
+ },
+ {
+  "at_ms": 12890.22,
+  "type": "response.output_item.added",
+  "response_id": "resp-duplex-0466dd9f7c5c4a8994c50a7e9ce6ed1e-1-2da57675"
+ },
+ {
+  "at_ms": 12890.37,
+  "type": "response.content_part.added",
+  "response_id": "resp-duplex-0466dd9f7c5c4a8994c50a7e9ce6ed1e-1-2da57675"
+ },
+ {
+  "at_ms": 12890.85,
+  "type": "response.speak",
+  "response_id": "resp-duplex-0466dd9f7c5c4a8994c50a7e9ce6ed1e-1-2da57675"
+ },
+ {
+  "at_ms": 12894.17,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-0466dd9f7c5c4a8994c50a7e9ce6ed1e-1-2da57675",
+  "wire_bytes": 6720,
+  "format": "g711_alaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 12894.43,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-0466dd9f7c5c4a8994c50a7e9ce6ed1e-1-2da57675",
+  "delta": "打断一下，北"
+ },
+ {
+  "at_ms": 13633.2,
+  "type": "session.closed",
+  "response_id": null
+ }
+]

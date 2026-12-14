@@ -1,0 +1,193 @@
+[
+ {
+  "at_ms": 16.89,
+  "type": "input_audio_buffer.speech_started",
+  "response_id": null
+ },
+ {
+  "at_ms": 1020.11,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 1937.39,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 2940.08,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 3942.41,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 6134.13,
+  "type": "response.created",
+  "response_id": "resp-duplex-3ca8c9cbb53c49ac823cd1abcd4d2ee5-0-523fd3cb"
+ },
+ {
+  "at_ms": 6134.28,
+  "type": "conversation.item.added",
+  "response_id": null
+ },
+ {
+  "at_ms": 6134.31,
+  "type": "conversation.item.created",
+  "response_id": null
+ },
+ {
+  "at_ms": 6134.41,
+  "type": "response.output_item.added",
+  "response_id": "resp-duplex-3ca8c9cbb53c49ac823cd1abcd4d2ee5-0-523fd3cb"
+ },
+ {
+  "at_ms": 6134.87,
+  "type": "response.content_part.added",
+  "response_id": "resp-duplex-3ca8c9cbb53c49ac823cd1abcd4d2ee5-0-523fd3cb"
+ },
+ {
+  "at_ms": 6135.69,
+  "type": "response.speak",
+  "response_id": "resp-duplex-3ca8c9cbb53c49ac823cd1abcd4d2ee5-0-523fd3cb"
+ },
+ {
+  "at_ms": 6136.3,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-3ca8c9cbb53c49ac823cd1abcd4d2ee5-0-523fd3cb",
+  "wire_bytes": 1280,
+  "format": "g711_alaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 6136.46,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-3ca8c9cbb53c49ac823cd1abcd4d2ee5-0-523fd3cb",
+  "delta": "嗯，如果"
+ },
+ {
+  "at_ms": 6218.21,
+  "type": "playback.acknowledged",
+  "response_id": null
+ },
+ {
+  "at_ms": 7765.78,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-3ca8c9cbb53c49ac823cd1abcd4d2ee5-0-523fd3cb",
+  "wire_bytes": 8000,
+  "format": "g711_alaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 7766.11,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-3ca8c9cbb53c49ac823cd1abcd4d2ee5-0-523fd3cb",
+  "delta": "说想去看"
+ },
+ {
+  "at_ms": 9024.78,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-3ca8c9cbb53c49ac823cd1abcd4d2ee5-0-523fd3cb",
+  "wire_bytes": 8000,
+  "format": "g711_alaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 9025.1,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-3ca8c9cbb53c49ac823cd1abcd4d2ee5-0-523fd3cb",
+  "delta": "美丽的风景啊，当"
+ },
+ {
+  "at_ms": 10081.09,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-3ca8c9cbb53c49ac823cd1abcd4d2ee5-0-523fd3cb",
+  "wire_bytes": 8000,
+  "format": "g711_alaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 10081.42,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-3ca8c9cbb53c49ac823cd1abcd4d2ee5-0-523fd3cb",
+  "delta": "然有啦。"
+ },
+ {
+  "at_ms": 11083.48,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-3ca8c9cbb53c49ac823cd1abcd4d2ee5-0-523fd3cb",
+  "wire_bytes": 8000,
+  "format": "g711_alaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 11083.77,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-3ca8c9cbb53c49ac823cd1abcd4d2ee5-0-523fd3cb",
+  "delta": "嗯，像"
+ },
+ {
+  "at_ms": 12158.15,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-3ca8c9cbb53c49ac823cd1abcd4d2ee5-0-523fd3cb",
+  "wire_bytes": 8000,
+  "format": "g711_alaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 12158.48,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-3ca8c9cbb53c49ac823cd1abcd4d2ee5-0-523fd3cb",
+  "delta": "之前电影当"
+ },
+ {
+  "at_ms": 13227.16,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-3ca8c9cbb53c49ac823cd1abcd4d2ee5-0-523fd3cb",
+  "wire_bytes": 8000,
+  "format": "g711_alaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 13227.46,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-3ca8c9cbb53c49ac823cd1abcd4d2ee5-0-523fd3cb",
+  "delta": "中的，就"
+ },
+ {
+  "at_ms": 14272.11,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-3ca8c9cbb53c49ac823cd1abcd4d2ee5-0-523fd3cb",
+  "wire_bytes": 8000,
+  "format": "g711_alaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 14272.43,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-3ca8c9cbb53c49ac823cd1abcd4d2ee5-0-523fd3cb",
+  "delta": "是那个"
+ },
+ {
+  "at_ms": 15362.85,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-3ca8c9cbb53c49ac823cd1abcd4d2ee5-0-523fd3cb",
+  "wire_bytes": 8000,
+  "format": "g711_alaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 15363.17,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-3ca8c9cbb53c49ac823cd1abcd4d2ee5-0-523fd3cb",
+  "delta": "什么呀？《非"
+ },
+ {
+  "at_ms": 15822.77,
+  "type": "session.closed",
+  "response_id": null
+ }
+]

@@ -1,0 +1,176 @@
+[
+ {
+  "at_ms": 13.71,
+  "type": "input_audio_buffer.speech_started",
+  "response_id": null
+ },
+ {
+  "at_ms": 1017.25,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 1956.09,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 2959.93,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 3959.88,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 6140.86,
+  "type": "response.created",
+  "response_id": "resp-duplex-c47e362309b540f19a7c1f49ae2fbadb-0-3ea9329a"
+ },
+ {
+  "at_ms": 6141.03,
+  "type": "conversation.item.added",
+  "response_id": null
+ },
+ {
+  "at_ms": 6141.05,
+  "type": "conversation.item.created",
+  "response_id": null
+ },
+ {
+  "at_ms": 6141.13,
+  "type": "response.output_item.added",
+  "response_id": "resp-duplex-c47e362309b540f19a7c1f49ae2fbadb-0-3ea9329a"
+ },
+ {
+  "at_ms": 6141.48,
+  "type": "response.content_part.added",
+  "response_id": "resp-duplex-c47e362309b540f19a7c1f49ae2fbadb-0-3ea9329a"
+ },
+ {
+  "at_ms": 6142.39,
+  "type": "response.speak",
+  "response_id": "resp-duplex-c47e362309b540f19a7c1f49ae2fbadb-0-3ea9329a"
+ },
+ {
+  "at_ms": 6143.03,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-c47e362309b540f19a7c1f49ae2fbadb-0-3ea9329a",
+  "wire_bytes": 1280,
+  "format": "g711_alaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 6143.23,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-c47e362309b540f19a7c1f49ae2fbadb-0-3ea9329a",
+  "delta": "嗯，如果"
+ },
+ {
+  "at_ms": 6215.08,
+  "type": "playback.acknowledged",
+  "response_id": null
+ },
+ {
+  "at_ms": 6416.84,
+  "type": "response.output_audio.done",
+  "response_id": "resp-duplex-c47e362309b540f19a7c1f49ae2fbadb-0-3ea9329a"
+ },
+ {
+  "at_ms": 6417.12,
+  "type": "response.output_audio_transcript.done",
+  "response_id": "resp-duplex-c47e362309b540f19a7c1f49ae2fbadb-0-3ea9329a"
+ },
+ {
+  "at_ms": 6417.4,
+  "type": "response.content_part.done",
+  "response_id": "resp-duplex-c47e362309b540f19a7c1f49ae2fbadb-0-3ea9329a"
+ },
+ {
+  "at_ms": 6417.75,
+  "type": "response.output_item.done",
+  "response_id": "resp-duplex-c47e362309b540f19a7c1f49ae2fbadb-0-3ea9329a"
+ },
+ {
+  "at_ms": 6418.34,
+  "type": "conversation.item.done",
+  "response_id": null
+ },
+ {
+  "at_ms": 6419.09,
+  "type": "response.done",
+  "response_id": "resp-duplex-c47e362309b540f19a7c1f49ae2fbadb-0-3ea9329a",
+  "status": "cancelled"
+ },
+ {
+  "at_ms": 6419.22,
+  "type": "rate_limits.updated",
+  "response_id": null
+ },
+ {
+  "at_ms": 7009.07,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 7956.92,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 8938.08,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 11392.4,
+  "type": "response.created",
+  "response_id": "resp-duplex-c47e362309b540f19a7c1f49ae2fbadb-1-b82fd803"
+ },
+ {
+  "at_ms": 11392.57,
+  "type": "conversation.item.added",
+  "response_id": null
+ },
+ {
+  "at_ms": 11392.6,
+  "type": "conversation.item.created",
+  "response_id": null
+ },
+ {
+  "at_ms": 11392.76,
+  "type": "response.output_item.added",
+  "response_id": "resp-duplex-c47e362309b540f19a7c1f49ae2fbadb-1-b82fd803"
+ },
+ {
+  "at_ms": 11392.93,
+  "type": "response.content_part.added",
+  "response_id": "resp-duplex-c47e362309b540f19a7c1f49ae2fbadb-1-b82fd803"
+ },
+ {
+  "at_ms": 11393.37,
+  "type": "response.speak",
+  "response_id": "resp-duplex-c47e362309b540f19a7c1f49ae2fbadb-1-b82fd803"
+ },
+ {
+  "at_ms": 11395.59,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-c47e362309b540f19a7c1f49ae2fbadb-1-b82fd803",
+  "wire_bytes": 2880,
+  "format": "g711_alaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 11395.78,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-c47e362309b540f19a7c1f49ae2fbadb-1-b82fd803",
+  "delta": "好的，那"
+ },
+ {
+  "at_ms": 12017.35,
+  "type": "session.closed",
+  "response_id": null
+ }
+]

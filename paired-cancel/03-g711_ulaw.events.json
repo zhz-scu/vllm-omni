@@ -1,0 +1,185 @@
+[
+ {
+  "at_ms": 19.07,
+  "type": "input_audio_buffer.speech_started",
+  "response_id": null
+ },
+ {
+  "at_ms": 1025.67,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 1969.56,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 2946.24,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 4990.29,
+  "type": "response.created",
+  "response_id": "resp-duplex-4f784a5087df40c894bb99e7f25e89ca-0-fab2beef"
+ },
+ {
+  "at_ms": 4991.02,
+  "type": "conversation.item.added",
+  "response_id": null
+ },
+ {
+  "at_ms": 4991.47,
+  "type": "conversation.item.created",
+  "response_id": null
+ },
+ {
+  "at_ms": 4991.62,
+  "type": "response.output_item.added",
+  "response_id": "resp-duplex-4f784a5087df40c894bb99e7f25e89ca-0-fab2beef"
+ },
+ {
+  "at_ms": 4991.85,
+  "type": "response.content_part.added",
+  "response_id": "resp-duplex-4f784a5087df40c894bb99e7f25e89ca-0-fab2beef"
+ },
+ {
+  "at_ms": 4992.18,
+  "type": "response.speak",
+  "response_id": "resp-duplex-4f784a5087df40c894bb99e7f25e89ca-0-fab2beef"
+ },
+ {
+  "at_ms": 4992.56,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-4f784a5087df40c894bb99e7f25e89ca-0-fab2beef",
+  "wire_bytes": 320,
+  "format": "g711_ulaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 4992.69,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-4f784a5087df40c894bb99e7f25e89ca-0-fab2beef",
+  "delta": "如果想"
+ },
+ {
+  "at_ms": 6788.5,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-4f784a5087df40c894bb99e7f25e89ca-0-fab2beef",
+  "wire_bytes": 8000,
+  "format": "g711_ulaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 6788.74,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-4f784a5087df40c894bb99e7f25e89ca-0-fab2beef",
+  "delta": "去看美丽"
+ },
+ {
+  "at_ms": 6821.11,
+  "type": "playback.acknowledged",
+  "response_id": null
+ },
+ {
+  "at_ms": 7021.89,
+  "type": "response.output_audio.done",
+  "response_id": "resp-duplex-4f784a5087df40c894bb99e7f25e89ca-0-fab2beef"
+ },
+ {
+  "at_ms": 7022.2,
+  "type": "response.output_audio_transcript.done",
+  "response_id": "resp-duplex-4f784a5087df40c894bb99e7f25e89ca-0-fab2beef"
+ },
+ {
+  "at_ms": 7022.76,
+  "type": "response.content_part.done",
+  "response_id": "resp-duplex-4f784a5087df40c894bb99e7f25e89ca-0-fab2beef"
+ },
+ {
+  "at_ms": 7023.28,
+  "type": "response.output_item.done",
+  "response_id": "resp-duplex-4f784a5087df40c894bb99e7f25e89ca-0-fab2beef"
+ },
+ {
+  "at_ms": 7023.83,
+  "type": "conversation.item.done",
+  "response_id": null
+ },
+ {
+  "at_ms": 7024.06,
+  "type": "response.done",
+  "response_id": "resp-duplex-4f784a5087df40c894bb99e7f25e89ca-0-fab2beef",
+  "status": "cancelled"
+ },
+ {
+  "at_ms": 7024.16,
+  "type": "rate_limits.updated",
+  "response_id": null
+ },
+ {
+  "at_ms": 8025.46,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 8946.7,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 9947.85,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 12173.69,
+  "type": "response.created",
+  "response_id": "resp-duplex-4f784a5087df40c894bb99e7f25e89ca-1-faa375f3"
+ },
+ {
+  "at_ms": 12173.82,
+  "type": "conversation.item.added",
+  "response_id": null
+ },
+ {
+  "at_ms": 12173.95,
+  "type": "conversation.item.created",
+  "response_id": null
+ },
+ {
+  "at_ms": 12174.13,
+  "type": "response.output_item.added",
+  "response_id": "resp-duplex-4f784a5087df40c894bb99e7f25e89ca-1-faa375f3"
+ },
+ {
+  "at_ms": 12174.33,
+  "type": "response.content_part.added",
+  "response_id": "resp-duplex-4f784a5087df40c894bb99e7f25e89ca-1-faa375f3"
+ },
+ {
+  "at_ms": 12175.34,
+  "type": "response.speak",
+  "response_id": "resp-duplex-4f784a5087df40c894bb99e7f25e89ca-1-faa375f3"
+ },
+ {
+  "at_ms": 12175.9,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-4f784a5087df40c894bb99e7f25e89ca-1-faa375f3",
+  "wire_bytes": 1280,
+  "format": "g711_ulaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 12176.06,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-4f784a5087df40c894bb99e7f25e89ca-1-faa375f3",
+  "delta": "呃，如果"
+ },
+ {
+  "at_ms": 12824.26,
+  "type": "session.closed",
+  "response_id": null
+ }
+]

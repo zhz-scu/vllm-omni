@@ -1,0 +1,193 @@
+[
+ {
+  "at_ms": 18.68,
+  "type": "input_audio_buffer.speech_started",
+  "response_id": null
+ },
+ {
+  "at_ms": 1027.24,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 1945.65,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 2946.02,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 3945.87,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 6061.17,
+  "type": "response.created",
+  "response_id": "resp-duplex-0d2507bdd23047219a347d46fdfe81f6-0-a9644df0"
+ },
+ {
+  "at_ms": 6061.33,
+  "type": "conversation.item.added",
+  "response_id": null
+ },
+ {
+  "at_ms": 6061.4,
+  "type": "conversation.item.created",
+  "response_id": null
+ },
+ {
+  "at_ms": 6061.69,
+  "type": "response.output_item.added",
+  "response_id": "resp-duplex-0d2507bdd23047219a347d46fdfe81f6-0-a9644df0"
+ },
+ {
+  "at_ms": 6061.83,
+  "type": "response.content_part.added",
+  "response_id": "resp-duplex-0d2507bdd23047219a347d46fdfe81f6-0-a9644df0"
+ },
+ {
+  "at_ms": 6062.63,
+  "type": "response.speak",
+  "response_id": "resp-duplex-0d2507bdd23047219a347d46fdfe81f6-0-a9644df0"
+ },
+ {
+  "at_ms": 6063.22,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-0d2507bdd23047219a347d46fdfe81f6-0-a9644df0",
+  "wire_bytes": 1280,
+  "format": "g711_ulaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 6063.39,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-0d2507bdd23047219a347d46fdfe81f6-0-a9644df0",
+  "delta": "从前有"
+ },
+ {
+  "at_ms": 6219.65,
+  "type": "playback.acknowledged",
+  "response_id": null
+ },
+ {
+  "at_ms": 7737.79,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-0d2507bdd23047219a347d46fdfe81f6-0-a9644df0",
+  "wire_bytes": 8000,
+  "format": "g711_ulaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 7738.07,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-0d2507bdd23047219a347d46fdfe81f6-0-a9644df0",
+  "delta": "个小男孩"
+ },
+ {
+  "at_ms": 9001.12,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-0d2507bdd23047219a347d46fdfe81f6-0-a9644df0",
+  "wire_bytes": 8000,
+  "format": "g711_ulaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 9001.46,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-0d2507bdd23047219a347d46fdfe81f6-0-a9644df0",
+  "delta": "叫小明。他"
+ },
+ {
+  "at_ms": 10029.21,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-0d2507bdd23047219a347d46fdfe81f6-0-a9644df0",
+  "wire_bytes": 8000,
+  "format": "g711_ulaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 10029.49,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-0d2507bdd23047219a347d46fdfe81f6-0-a9644df0",
+  "delta": "住"
+ },
+ {
+  "at_ms": 11102.87,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-0d2507bdd23047219a347d46fdfe81f6-0-a9644df0",
+  "wire_bytes": 8000,
+  "format": "g711_ulaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 11103.16,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-0d2507bdd23047219a347d46fdfe81f6-0-a9644df0",
+  "delta": "在山"
+ },
+ {
+  "at_ms": 12231.67,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-0d2507bdd23047219a347d46fdfe81f6-0-a9644df0",
+  "wire_bytes": 8000,
+  "format": "g711_ulaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 12232.0,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-0d2507bdd23047219a347d46fdfe81f6-0-a9644df0",
+  "delta": "脚下"
+ },
+ {
+  "at_ms": 13342.29,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-0d2507bdd23047219a347d46fdfe81f6-0-a9644df0",
+  "wire_bytes": 8000,
+  "format": "g711_ulaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 13342.62,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-0d2507bdd23047219a347d46fdfe81f6-0-a9644df0",
+  "delta": "的小村"
+ },
+ {
+  "at_ms": 14476.01,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-0d2507bdd23047219a347d46fdfe81f6-0-a9644df0",
+  "wire_bytes": 8000,
+  "format": "g711_ulaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 14476.33,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-0d2507bdd23047219a347d46fdfe81f6-0-a9644df0",
+  "delta": "庄里。"
+ },
+ {
+  "at_ms": 15580.55,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-0d2507bdd23047219a347d46fdfe81f6-0-a9644df0",
+  "wire_bytes": 8000,
+  "format": "g711_ulaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 15580.89,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-0d2507bdd23047219a347d46fdfe81f6-0-a9644df0",
+  "delta": "每"
+ },
+ {
+  "at_ms": 15624.3,
+  "type": "session.closed",
+  "response_id": null
+ }
+]

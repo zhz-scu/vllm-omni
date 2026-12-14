@@ -1,0 +1,198 @@
+[
+ {
+  "at_ms": 15.89,
+  "type": "input_audio_buffer.speech_started",
+  "response_id": null
+ },
+ {
+  "at_ms": 1021.32,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 1941.17,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 2941.05,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 3938.41,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 4939.34,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 7159.87,
+  "type": "response.created",
+  "response_id": "resp-duplex-be3e81f8405c48809ee9a65a5cdf0b32-0-5bdc18c8"
+ },
+ {
+  "at_ms": 7160.03,
+  "type": "conversation.item.added",
+  "response_id": null
+ },
+ {
+  "at_ms": 7160.05,
+  "type": "conversation.item.created",
+  "response_id": null
+ },
+ {
+  "at_ms": 7160.12,
+  "type": "response.output_item.added",
+  "response_id": "resp-duplex-be3e81f8405c48809ee9a65a5cdf0b32-0-5bdc18c8"
+ },
+ {
+  "at_ms": 7160.31,
+  "type": "response.content_part.added",
+  "response_id": "resp-duplex-be3e81f8405c48809ee9a65a5cdf0b32-0-5bdc18c8"
+ },
+ {
+  "at_ms": 7160.57,
+  "type": "response.speak",
+  "response_id": "resp-duplex-be3e81f8405c48809ee9a65a5cdf0b32-0-5bdc18c8"
+ },
+ {
+  "at_ms": 7164.49,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-be3e81f8405c48809ee9a65a5cdf0b32-0-5bdc18c8",
+  "wire_bytes": 13440,
+  "format": "pcm16",
+  "sample_rate_hz": 24000
+ },
+ {
+  "at_ms": 7164.76,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-be3e81f8405c48809ee9a65a5cdf0b32-0-5bdc18c8",
+  "delta": "小学运"
+ },
+ {
+  "at_ms": 7216.52,
+  "type": "playback.acknowledged",
+  "response_id": null
+ },
+ {
+  "at_ms": 8781.35,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-be3e81f8405c48809ee9a65a5cdf0b32-0-5bdc18c8",
+  "wire_bytes": 48000,
+  "format": "pcm16",
+  "sample_rate_hz": 24000
+ },
+ {
+  "at_ms": 8782.01,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-be3e81f8405c48809ee9a65a5cdf0b32-0-5bdc18c8",
+  "delta": "动项目可"
+ },
+ {
+  "at_ms": 10050.79,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-be3e81f8405c48809ee9a65a5cdf0b32-0-5bdc18c8",
+  "wire_bytes": 48000,
+  "format": "pcm16",
+  "sample_rate_hz": 24000
+ },
+ {
+  "at_ms": 10051.44,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-be3e81f8405c48809ee9a65a5cdf0b32-0-5bdc18c8",
+  "delta": "多了，有跳绳、"
+ },
+ {
+  "at_ms": 11236.72,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-be3e81f8405c48809ee9a65a5cdf0b32-0-5bdc18c8",
+  "wire_bytes": 48000,
+  "format": "pcm16",
+  "sample_rate_hz": 24000
+ },
+ {
+  "at_ms": 11237.37,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-be3e81f8405c48809ee9a65a5cdf0b32-0-5bdc18c8",
+  "delta": "跑"
+ },
+ {
+  "at_ms": 12259.11,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-be3e81f8405c48809ee9a65a5cdf0b32-0-5bdc18c8",
+  "wire_bytes": 48000,
+  "format": "pcm16",
+  "sample_rate_hz": 24000
+ },
+ {
+  "at_ms": 12259.79,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-be3e81f8405c48809ee9a65a5cdf0b32-0-5bdc18c8",
+  "delta": "步、踢"
+ },
+ {
+  "at_ms": 13337.02,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-be3e81f8405c48809ee9a65a5cdf0b32-0-5bdc18c8",
+  "wire_bytes": 48000,
+  "format": "pcm16",
+  "sample_rate_hz": 24000
+ },
+ {
+  "at_ms": 13337.62,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-be3e81f8405c48809ee9a65a5cdf0b32-0-5bdc18c8",
+  "delta": "毽子、打"
+ },
+ {
+  "at_ms": 14415.57,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-be3e81f8405c48809ee9a65a5cdf0b32-0-5bdc18c8",
+  "wire_bytes": 48000,
+  "format": "pcm16",
+  "sample_rate_hz": 24000
+ },
+ {
+  "at_ms": 14416.25,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-be3e81f8405c48809ee9a65a5cdf0b32-0-5bdc18c8",
+  "delta": "篮球、踢"
+ },
+ {
+  "at_ms": 15517.07,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-be3e81f8405c48809ee9a65a5cdf0b32-0-5bdc18c8",
+  "wire_bytes": 48000,
+  "format": "pcm16",
+  "sample_rate_hz": 24000
+ },
+ {
+  "at_ms": 15517.69,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-be3e81f8405c48809ee9a65a5cdf0b32-0-5bdc18c8",
+  "delta": "足球。跳"
+ },
+ {
+  "at_ms": 16625.31,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-be3e81f8405c48809ee9a65a5cdf0b32-0-5bdc18c8",
+  "wire_bytes": 48000,
+  "format": "pcm16",
+  "sample_rate_hz": 24000
+ },
+ {
+  "at_ms": 16626.0,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-be3e81f8405c48809ee9a65a5cdf0b32-0-5bdc18c8",
+  "delta": "绳是"
+ },
+ {
+  "at_ms": 16822.39,
+  "type": "session.closed",
+  "response_id": null
+ }
+]

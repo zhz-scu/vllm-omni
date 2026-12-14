@@ -1,0 +1,181 @@
+[
+ {
+  "at_ms": 14.47,
+  "type": "input_audio_buffer.speech_started",
+  "response_id": null
+ },
+ {
+  "at_ms": 1024.47,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 1964.82,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 2965.91,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 3941.53,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 6173.07,
+  "type": "response.created",
+  "response_id": "resp-duplex-9eae83ff3ff34c819e2348f8974507ee-0-fbeb5d20"
+ },
+ {
+  "at_ms": 6173.23,
+  "type": "conversation.item.added",
+  "response_id": null
+ },
+ {
+  "at_ms": 6173.26,
+  "type": "conversation.item.created",
+  "response_id": null
+ },
+ {
+  "at_ms": 6173.33,
+  "type": "response.output_item.added",
+  "response_id": "resp-duplex-9eae83ff3ff34c819e2348f8974507ee-0-fbeb5d20"
+ },
+ {
+  "at_ms": 6173.59,
+  "type": "response.content_part.added",
+  "response_id": "resp-duplex-9eae83ff3ff34c819e2348f8974507ee-0-fbeb5d20"
+ },
+ {
+  "at_ms": 6174.02,
+  "type": "response.speak",
+  "response_id": "resp-duplex-9eae83ff3ff34c819e2348f8974507ee-0-fbeb5d20"
+ },
+ {
+  "at_ms": 6175.11,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-9eae83ff3ff34c819e2348f8974507ee-0-fbeb5d20",
+  "wire_bytes": 1280,
+  "format": "g711_ulaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 6175.28,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-9eae83ff3ff34c819e2348f8974507ee-0-fbeb5d20",
+  "delta": "嗯，如果"
+ },
+ {
+  "at_ms": 6216.32,
+  "type": "playback.acknowledged",
+  "response_id": null
+ },
+ {
+  "at_ms": 6418.93,
+  "type": "response.output_audio.done",
+  "response_id": "resp-duplex-9eae83ff3ff34c819e2348f8974507ee-0-fbeb5d20"
+ },
+ {
+  "at_ms": 6419.11,
+  "type": "response.output_audio_transcript.done",
+  "response_id": "resp-duplex-9eae83ff3ff34c819e2348f8974507ee-0-fbeb5d20"
+ },
+ {
+  "at_ms": 6419.47,
+  "type": "response.content_part.done",
+  "response_id": "resp-duplex-9eae83ff3ff34c819e2348f8974507ee-0-fbeb5d20"
+ },
+ {
+  "at_ms": 6419.75,
+  "type": "response.output_item.done",
+  "response_id": "resp-duplex-9eae83ff3ff34c819e2348f8974507ee-0-fbeb5d20"
+ },
+ {
+  "at_ms": 6419.96,
+  "type": "conversation.item.done",
+  "response_id": null
+ },
+ {
+  "at_ms": 6420.21,
+  "type": "response.done",
+  "response_id": "resp-duplex-9eae83ff3ff34c819e2348f8974507ee-0-fbeb5d20",
+  "status": "cancelled"
+ },
+ {
+  "at_ms": 6420.31,
+  "type": "rate_limits.updated",
+  "response_id": null
+ },
+ {
+  "at_ms": 7011.19,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 7962.71,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 8939.82,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 9937.93,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 12133.66,
+  "type": "response.created",
+  "response_id": "resp-duplex-9eae83ff3ff34c819e2348f8974507ee-1-5de1e4d5"
+ },
+ {
+  "at_ms": 12133.82,
+  "type": "conversation.item.added",
+  "response_id": null
+ },
+ {
+  "at_ms": 12133.85,
+  "type": "conversation.item.created",
+  "response_id": null
+ },
+ {
+  "at_ms": 12133.97,
+  "type": "response.output_item.added",
+  "response_id": "resp-duplex-9eae83ff3ff34c819e2348f8974507ee-1-5de1e4d5"
+ },
+ {
+  "at_ms": 12134.27,
+  "type": "response.content_part.added",
+  "response_id": "resp-duplex-9eae83ff3ff34c819e2348f8974507ee-1-5de1e4d5"
+ },
+ {
+  "at_ms": 12134.77,
+  "type": "response.speak",
+  "response_id": "resp-duplex-9eae83ff3ff34c819e2348f8974507ee-1-5de1e4d5"
+ },
+ {
+  "at_ms": 12135.78,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-9eae83ff3ff34c819e2348f8974507ee-1-5de1e4d5",
+  "wire_bytes": 1280,
+  "format": "g711_ulaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 12135.94,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-9eae83ff3ff34c819e2348f8974507ee-1-5de1e4d5",
+  "delta": "嗯，如"
+ },
+ {
+  "at_ms": 12819.21,
+  "type": "session.closed",
+  "response_id": null
+ }
+]

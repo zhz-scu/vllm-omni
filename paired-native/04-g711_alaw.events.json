@@ -1,0 +1,207 @@
+[
+ {
+  "at_ms": 14.22,
+  "type": "input_audio_buffer.speech_started",
+  "response_id": null
+ },
+ {
+  "at_ms": 1017.27,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 1969.78,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 2937.79,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 3967.29,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 6829.96,
+  "type": "response.created",
+  "response_id": "resp-duplex-fde229a596be4541a9aaf34ca8d409d5-0-d7129aaf"
+ },
+ {
+  "at_ms": 6830.11,
+  "type": "conversation.item.added",
+  "response_id": null
+ },
+ {
+  "at_ms": 6830.14,
+  "type": "conversation.item.created",
+  "response_id": null
+ },
+ {
+  "at_ms": 6830.33,
+  "type": "response.output_item.added",
+  "response_id": "resp-duplex-fde229a596be4541a9aaf34ca8d409d5-0-d7129aaf"
+ },
+ {
+  "at_ms": 6830.46,
+  "type": "response.content_part.added",
+  "response_id": "resp-duplex-fde229a596be4541a9aaf34ca8d409d5-0-d7129aaf"
+ },
+ {
+  "at_ms": 6830.95,
+  "type": "response.speak",
+  "response_id": "resp-duplex-fde229a596be4541a9aaf34ca8d409d5-0-d7129aaf"
+ },
+ {
+  "at_ms": 6834.24,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-fde229a596be4541a9aaf34ca8d409d5-0-d7129aaf",
+  "wire_bytes": 6720,
+  "format": "g711_alaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 6834.48,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-fde229a596be4541a9aaf34ca8d409d5-0-d7129aaf",
+  "delta": "上海菜，"
+ },
+ {
+  "at_ms": 7015.74,
+  "type": "playback.acknowledged",
+  "response_id": null
+ },
+ {
+  "at_ms": 7777.09,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-fde229a596be4541a9aaf34ca8d409d5-0-d7129aaf",
+  "wire_bytes": 8000,
+  "format": "g711_alaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 7777.38,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-fde229a596be4541a9aaf34ca8d409d5-0-d7129aaf",
+  "delta": "又"
+ },
+ {
+  "at_ms": 9026.1,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-fde229a596be4541a9aaf34ca8d409d5-0-d7129aaf",
+  "wire_bytes": 8000,
+  "format": "g711_alaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 9026.38,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-fde229a596be4541a9aaf34ca8d409d5-0-d7129aaf",
+  "delta": "叫本帮菜，是"
+ },
+ {
+  "at_ms": 10099.22,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-fde229a596be4541a9aaf34ca8d409d5-0-d7129aaf",
+  "wire_bytes": 8000,
+  "format": "g711_alaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 10099.52,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-fde229a596be4541a9aaf34ca8d409d5-0-d7129aaf",
+  "delta": "上"
+ },
+ {
+  "at_ms": 11139.41,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-fde229a596be4541a9aaf34ca8d409d5-0-d7129aaf",
+  "wire_bytes": 8000,
+  "format": "g711_alaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 11139.73,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-fde229a596be4541a9aaf34ca8d409d5-0-d7129aaf",
+  "delta": "海本地的传"
+ },
+ {
+  "at_ms": 12208.09,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-fde229a596be4541a9aaf34ca8d409d5-0-d7129aaf",
+  "wire_bytes": 8000,
+  "format": "g711_alaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 12208.43,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-fde229a596be4541a9aaf34ca8d409d5-0-d7129aaf",
+  "delta": "统美食。它"
+ },
+ {
+  "at_ms": 13245.42,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-fde229a596be4541a9aaf34ca8d409d5-0-d7129aaf",
+  "wire_bytes": 8000,
+  "format": "g711_alaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 13245.77,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-fde229a596be4541a9aaf34ca8d409d5-0-d7129aaf",
+  "delta": "以口味"
+ },
+ {
+  "at_ms": 14275.04,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-fde229a596be4541a9aaf34ca8d409d5-0-d7129aaf",
+  "wire_bytes": 8000,
+  "format": "g711_alaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 14275.39,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-fde229a596be4541a9aaf34ca8d409d5-0-d7129aaf",
+  "delta": "鲜甜、咸中"
+ },
+ {
+  "at_ms": 15339.36,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-fde229a596be4541a9aaf34ca8d409d5-0-d7129aaf",
+  "wire_bytes": 8000,
+  "format": "g711_alaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 15339.7,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-fde229a596be4541a9aaf34ca8d409d5-0-d7129aaf",
+  "delta": "带鲜而著称。"
+ },
+ {
+  "at_ms": 16342.97,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-fde229a596be4541a9aaf34ca8d409d5-0-d7129aaf",
+  "wire_bytes": 8000,
+  "format": "g711_alaw",
+  "sample_rate_hz": 8000
+ },
+ {
+  "at_ms": 16343.32,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-fde229a596be4541a9aaf34ca8d409d5-0-d7129aaf",
+  "delta": "像红"
+ },
+ {
+  "at_ms": 16820.13,
+  "type": "session.closed",
+  "response_id": null
+ }
+]
