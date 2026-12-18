@@ -1,0 +1,837 @@
+[
+ {
+  "at_ms": 705.73,
+  "type": "verified_session",
+  "audio": {
+   "input": {
+    "format": {
+     "type": "audio/pcm",
+     "rate": 16000
+    },
+    "sample_rate_hz": 16000
+   },
+   "output": {
+    "format": {
+     "type": "audio/pcm"
+    }
+   }
+  },
+  "overlap_policy": "barge_in_on_speech"
+ },
+ {
+  "at_ms": 897.63,
+  "type": "input_audio_buffer.speech_started",
+  "response_id": null
+ },
+ {
+  "at_ms": 3802.98,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 3953.96,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 4133.6,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 4858.11,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 5691.01,
+  "type": "input_audio_buffer.speech_stopped",
+  "response_id": null
+ },
+ {
+  "at_ms": 5855.75,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 23315.69,
+  "type": "response.created",
+  "response_id": "resp-duplex-6bc2d3193da249078d11b8afb4b1b35e-0-30e526d5"
+ },
+ {
+  "at_ms": 23315.91,
+  "type": "conversation.item.added",
+  "response_id": null
+ },
+ {
+  "at_ms": 23316.0,
+  "type": "conversation.item.created",
+  "response_id": null
+ },
+ {
+  "at_ms": 23316.21,
+  "type": "response.output_item.added",
+  "response_id": "resp-duplex-6bc2d3193da249078d11b8afb4b1b35e-0-30e526d5"
+ },
+ {
+  "at_ms": 23316.29,
+  "type": "response.content_part.added",
+  "response_id": "resp-duplex-6bc2d3193da249078d11b8afb4b1b35e-0-30e526d5"
+ },
+ {
+  "at_ms": 23317.0,
+  "type": "response.speak",
+  "response_id": "resp-duplex-6bc2d3193da249078d11b8afb4b1b35e-0-30e526d5"
+ },
+ {
+  "at_ms": 23318.41,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-6bc2d3193da249078d11b8afb4b1b35e-0-30e526d5",
+  "wire_bytes": 9600,
+  "format": "pcm16",
+  "sample_rate_hz": 24000
+ },
+ {
+  "at_ms": 23318.8,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-6bc2d3193da249078d11b8afb4b1b35e-0-30e526d5",
+  "delta": "从前有"
+ },
+ {
+  "at_ms": 23318.84,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 23329.16,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 23348.97,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 23368.73,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 23388.8,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 23409.57,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 23429.7,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 23429.87,
+  "type": "playback.acknowledged",
+  "response_id": null
+ },
+ {
+  "at_ms": 23448.75,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 23470.15,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 23489.71,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 23509.66,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 23532.52,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 23549.2,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 23569.72,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 23589.23,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 23611.12,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 23628.26,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 23653.62,
+  "type": "input_audio_buffer.speech_started",
+  "response_id": null
+ },
+ {
+  "at_ms": 23654.92,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "barge_in",
+  "reason": "server_vad_speech_started"
+ },
+ {
+  "at_ms": 23655.38,
+  "type": "response.output_audio.done",
+  "response_id": "resp-duplex-6bc2d3193da249078d11b8afb4b1b35e-0-30e526d5"
+ },
+ {
+  "at_ms": 23655.62,
+  "type": "response.output_audio_transcript.done",
+  "response_id": "resp-duplex-6bc2d3193da249078d11b8afb4b1b35e-0-30e526d5"
+ },
+ {
+  "at_ms": 23656.12,
+  "type": "response.content_part.done",
+  "response_id": "resp-duplex-6bc2d3193da249078d11b8afb4b1b35e-0-30e526d5"
+ },
+ {
+  "at_ms": 23656.15,
+  "type": "response.output_item.done",
+  "response_id": "resp-duplex-6bc2d3193da249078d11b8afb4b1b35e-0-30e526d5"
+ },
+ {
+  "at_ms": 23656.23,
+  "type": "conversation.item.done",
+  "response_id": null
+ },
+ {
+  "at_ms": 23656.44,
+  "type": "response.done",
+  "response_id": "resp-duplex-6bc2d3193da249078d11b8afb4b1b35e-0-30e526d5",
+  "status": "cancelled",
+  "status_details": {
+   "type": "cancelled",
+   "reason": "turn_detected"
+  }
+ },
+ {
+  "at_ms": 23656.55,
+  "type": "rate_limits.updated",
+  "response_id": null
+ },
+ {
+  "at_ms": 23984.46,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 24916.14,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 25873.34,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 26880.75,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 27249.45,
+  "type": "input_audio_buffer.speech_stopped",
+  "response_id": null
+ },
+ {
+  "at_ms": 27890.34,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 30860.89,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 31909.47,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 32895.83,
+  "type": "response.listen",
+  "response_id": null
+ },
+ {
+  "at_ms": 33686.05,
+  "type": "response.created",
+  "response_id": "resp-duplex-6bc2d3193da249078d11b8afb4b1b35e-0-96853900"
+ },
+ {
+  "at_ms": 33686.38,
+  "type": "conversation.item.added",
+  "response_id": null
+ },
+ {
+  "at_ms": 33686.43,
+  "type": "conversation.item.created",
+  "response_id": null
+ },
+ {
+  "at_ms": 33686.5,
+  "type": "response.output_item.added",
+  "response_id": "resp-duplex-6bc2d3193da249078d11b8afb4b1b35e-0-96853900"
+ },
+ {
+  "at_ms": 33686.59,
+  "type": "response.content_part.added",
+  "response_id": "resp-duplex-6bc2d3193da249078d11b8afb4b1b35e-0-96853900"
+ },
+ {
+  "at_ms": 33686.97,
+  "type": "response.speak",
+  "response_id": "resp-duplex-6bc2d3193da249078d11b8afb4b1b35e-0-96853900"
+ },
+ {
+  "at_ms": 33690.41,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-6bc2d3193da249078d11b8afb4b1b35e-0-96853900",
+  "wire_bytes": 40320,
+  "format": "pcm16",
+  "sample_rate_hz": 24000
+ },
+ {
+  "at_ms": 33690.93,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-6bc2d3193da249078d11b8afb4b1b35e-0-96853900",
+  "delta": "1加1等于2。"
+ },
+ {
+  "at_ms": 33693.97,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 33720.82,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 33728.82,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 33748.95,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 33768.42,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 33790.59,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 33809.42,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 33828.71,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 33850.52,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 33868.72,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 33890.49,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 33913.2,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 33929.03,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 33948.6,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 33970.84,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 33988.15,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34010.39,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34028.6,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34050.16,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34070.35,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34088.68,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34110.67,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34129.67,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34148.74,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34170.7,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34188.71,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34210.42,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34228.96,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34248.05,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34270.3,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34289.26,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34308.17,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34330.38,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34348.75,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34370.64,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34389.62,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34408.4,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34429.87,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34448.49,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34469.48,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34489.26,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34508.17,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34530.1,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34548.6,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34569.94,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34588.89,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34608.6,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34629.43,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34649.27,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34668.55,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34691.48,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34709.91,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34728.2,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34750.05,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34769.34,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34788.65,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34810.7,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34834.71,
+  "type": "response.output_audio.delta",
+  "response_id": "resp-duplex-6bc2d3193da249078d11b8afb4b1b35e-0-96853900",
+  "wire_bytes": 46080,
+  "format": "pcm16",
+  "sample_rate_hz": 24000
+ },
+ {
+  "at_ms": 34835.57,
+  "type": "response.output_audio_transcript.delta",
+  "response_id": "resp-duplex-6bc2d3193da249078d11b8afb4b1b35e-0-96853900",
+  "delta": ""
+ },
+ {
+  "at_ms": 34835.61,
+  "type": "response.output_audio.done",
+  "response_id": "resp-duplex-6bc2d3193da249078d11b8afb4b1b35e-0-96853900"
+ },
+ {
+  "at_ms": 34835.63,
+  "type": "response.output_audio_transcript.done",
+  "response_id": "resp-duplex-6bc2d3193da249078d11b8afb4b1b35e-0-96853900"
+ },
+ {
+  "at_ms": 34835.65,
+  "type": "response.content_part.done",
+  "response_id": "resp-duplex-6bc2d3193da249078d11b8afb4b1b35e-0-96853900"
+ },
+ {
+  "at_ms": 34835.67,
+  "type": "response.output_item.done",
+  "response_id": "resp-duplex-6bc2d3193da249078d11b8afb4b1b35e-0-96853900"
+ },
+ {
+  "at_ms": 34835.69,
+  "type": "conversation.item.done",
+  "response_id": null
+ },
+ {
+  "at_ms": 34835.87,
+  "type": "response.done",
+  "response_id": "resp-duplex-6bc2d3193da249078d11b8afb4b1b35e-0-96853900",
+  "status": "completed",
+  "status_details": {
+   "type": "completed",
+   "reason": "stop"
+  }
+ },
+ {
+  "at_ms": 34835.98,
+  "type": "rate_limits.updated",
+  "response_id": null
+ },
+ {
+  "at_ms": 34836.06,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34850.07,
+  "type": "overlap.decision",
+  "response_id": null,
+  "action": "listen",
+  "reason": "auto_response_continuous"
+ },
+ {
+  "at_ms": 34856.5,
+  "type": "session.closed",
+  "response_id": null
+ }
+]
